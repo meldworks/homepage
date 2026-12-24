@@ -1,0 +1,9 @@
+:HL["/_next/static/css/29632e9ebd3733b5.css","style"]
+:HL["/_next/static/css/e7fce420bc168890.css","style"]
+:HL["/_next/static/css/44db0dfe46c4ef7e.css","style"]
+:HL["/_next/static/css/d4871be4b6a89efd.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":"workplace","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"use-cases","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"en","h":112,"c":"$Q2"}]]
+0:{"b":"BQzNBKhkxzfT6z67L56Ur","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

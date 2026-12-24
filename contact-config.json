@@ -1,4 +1,4 @@
 {
-  "endpoint": "",
-  "turnstileSiteKey": ""
+  "endpoint": "https://meldworks-contact.yhayashi.workers.dev/api/contact",
+  "turnstileSiteKey": "0x4AAAAAAG_zoLrLFTFXDg8q"
 }
